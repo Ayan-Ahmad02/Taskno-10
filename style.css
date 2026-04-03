@@ -151,7 +151,7 @@ body{
 .img-area img{
     width:100%;
     animation: orbit 1s ease-in-out infinite;
-    animation-delay: 5s;
+    animation-delay: 2s;
 }
 
 
