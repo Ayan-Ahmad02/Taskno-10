@@ -1,0 +1,190 @@
+body{
+    margin:0;
+    padding:0;
+    font-family:Arial;
+}
+
+:root{
+    --primary: skyblue;
+    --secondary: deepskyblue;
+}
+
+.container{
+    width:100%;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:1rem 2rem;
+}
+
+.Logo{
+    font-size:1.8rem;
+    margin:0;
+}
+
+.link-nav{
+    display:flex;
+    list-style:none;
+    gap:1.5rem;
+    margin:0;
+    padding:0;
+}
+
+.link-nav li a{
+    text-decoration:none;
+    color:grey;
+    font-size:1rem;
+}
+
+.link-nav li a:hover{
+    color:black;
+}
+
+.login{
+    padding:6px 12px;
+    font-size:0.9rem;
+    color:rgb(47,211,214);
+    background-color:rgba(135,227,250,0.434);
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.login:hover{
+    background-color:rgb(47,211,214);
+    color:white;
+}
+
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:2rem;
+    gap:2rem;
+}
+
+
+.text{
+    flex:1;
+}
+
+.text h1{
+    font-size:2.5rem;
+}
+
+.text span{
+    color:var(--primary);
+}
+
+.text p{
+    font-size:1rem;
+}
+
+
+.btn{
+    padding:0.8rem 1.5rem;
+    border:none;
+    border-radius:5px;
+    background-color:var(--primary);
+    color:white;
+    cursor:pointer;
+     transition: all 0.4s ease;
+}
+
+.btn:hover{
+    background-color:var(--secondary);
+}
+
+
+
+@media(max-width:768px){
+    .hero{
+        flex-direction:column;
+        text-align:left;
+    }
+
+    .text h1{
+        font-size:2rem;
+    }
+
+    .link-nav{
+        gap:1rem;
+    }
+}
+
+
+@media(max-width:500px){
+    
+    .link-nav{
+        display:none;
+    }
+
+    .hero{
+        flex-direction:column;
+        text-align:left;
+    }
+
+    .text h1{
+        font-size:1.8rem;
+    }
+
+    .text p{
+        font-size:0.9rem;
+    }
+}
+
+.btn:hover {
+     background-color:var(--secondary);
+
+    transform: scale(1.2) rotate(10deg);
+}
+
+.img-area{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.img-area img{
+    width:100%;
+    animation: orbit 1s ease-in-out infinite;
+    animation-delay: 5s;
+}
+
+
+@keyframes orbit {
+    0%{
+        transform: translate(0, 0) scaleX(1);
+    }
+
+    20%{
+        transform: translate(30px, 0) scaleX(0.9);
+    }
+
+    40%{
+        transform: translate(30px, 30px) scaleX(0.7);
+    }
+
+    60%{
+        transform: translate(0, 30px) scaleX(0.7);
+    }
+
+    75%{
+        transform: translate(0, 15px) scaleX(0.85);
+    }
+
+    85%{
+        transform: translate(0, 5px) scaleX(0.95);
+    }
+
+    90%{
+    transform: translate(0, 0) scaleX(1);
+    }
+
+    100%{
+    transform: translate(0, 0) scaleX(1);
+    }
+}
